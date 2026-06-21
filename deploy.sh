@@ -13,8 +13,10 @@ log() {
 
 find_site_root() {
   for dir in \
+    "$HOME/proremont.co.il/public_html" \
     "$HOME/proremont.co.il" \
     "$HOME/neshkola/proremont.co.il" \
+    "$HOME/neshkola/proremont.co.il/public_html" \
     "$HOME/public_html" \
     "$HOME/htdocs/proremont.co.il"
   do
